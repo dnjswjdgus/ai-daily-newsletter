@@ -14,7 +14,7 @@
 | Secret 이름 | 값 |
 | :--- | :--- |
 | `GEMINI_API_KEY` | Google AI Studio에서 발급한 무료 API 키 |
-| `GMAIL_USER` | `wonjh1211@gmail.com` |
+| `GMAIL_USER` | 본인 Gmail 주소 (발송/수신 계정) |
 | `GMAIL_APP_PASSWORD` | Google 계정 → 보안 → 2단계 인증 → **앱 비밀번호** (16자리, 공백 제거) |
 
 (선택) 다른 메일 주소로 받고 싶다면 `RECIPIENT_EMAIL`을 추가하면 됩니다.
